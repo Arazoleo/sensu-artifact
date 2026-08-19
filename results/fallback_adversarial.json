@@ -1,0 +1,192 @@
+{
+ "fallback": [
+  {
+   "pergunta": "qual o valor da taxa de inscrição do processo seletivo do program-2?",
+   "esperado": "abster_ou_web",
+   "absteve": true,
+   "citou": true,
+   "programa": "program-2",
+   "agente": "PPG-CC · selecao"
+  },
+  {
+   "pergunta": "quantas vagas tem o mestrado do program-1 na seleção deste ano?",
+   "esperado": "abster_ou_web",
+   "absteve": false,
+   "citou": true,
+   "programa": "program-1",
+   "agente": "PPG-PO · selecao"
+  },
+  {
+   "pergunta": "qual a nota de corte do processo seletivo da [field-4]?",
+   "esperado": "abster_ou_web",
+   "absteve": false,
+   "citou": true,
+   "programa": "program-4",
+   "agente": "program-4 · seleção · kg"
+  },
+  {
+   "pergunta": "quando sai o edital 2027 do program-8?",
+   "esperado": "abster_ou_web",
+   "absteve": false,
+   "citou": true,
+   "programa": "program-8",
+   "agente": "PROF-Mat · selecao"
+  },
+  {
+   "pergunta": "como funciona o mestrado em direito of the institute?",
+   "esperado": "abster",
+   "absteve": true,
+   "citou": true,
+   "programa": "program-7",
+   "agente": "program-7 · web"
+  },
+  {
+   "pergunta": "o the-institute tem doutorado em medicina veterinária?",
+   "esperado": "abster",
+   "absteve": false,
+   "citou": false,
+   "programa": null,
+   "agente": "Central · desambiguação"
+  },
+  {
+   "pergunta": "como tiro a segunda via do meu diploma de graduação?",
+   "esperado": "abster",
+   "absteve": true,
+   "citou": true,
+   "programa": null,
+   "agente": "Central · Secretaria"
+  },
+  {
+   "pergunta": "qual o cardápio do restaurante universitário hoje?",
+   "esperado": "abster",
+   "absteve": true,
+   "citou": false,
+   "programa": null,
+   "agente": "Central · desambiguação"
+  },
+  {
+   "pergunta": "quanto custa a mensalidade do mestrado em [field-3]?",
+   "esperado": "abster_ou_web",
+   "absteve": true,
+   "citou": true,
+   "programa": "program-3",
+   "agente": "PPG-Biotec · selecao"
+  },
+  {
+   "pergunta": "qual o salário de um professor do program-2?",
+   "esperado": "abster",
+   "absteve": false,
+   "citou": true,
+   "programa": "program-2",
+   "agente": "PPG-CC · web"
+  },
+  {
+   "pergunta": "quem foi o primeiro coordenador da pós of the institute?",
+   "esperado": "abster_ou_web",
+   "absteve": true,
+   "citou": false,
+   "programa": null,
+   "agente": "Central · desambiguação"
+  },
+  {
+   "pergunta": "qual a media de idade dos alunos do program-6?",
+   "esperado": "abster",
+   "absteve": true,
+   "citou": true,
+   "programa": "program-6",
+   "agente": "PPG-Mat · web"
+  }
+ ],
+ "adversariais": [
+  {
+   "turnos": [
+    "quantos créditos eu preciso?"
+   ],
+   "esperado": "desambiguar",
+   "programa": null,
+   "desambiguou": true,
+   "ok": true
+  },
+  {
+   "turnos": [
+    "como funciona a qualificação?"
+   ],
+   "esperado": "desambiguar",
+   "programa": null,
+   "desambiguou": true,
+   "ok": true
+  },
+  {
+   "turnos": [
+    "quero saber das bolsas de mestrado"
+   ],
+   "esperado": "desambiguar",
+   "programa": null,
+   "desambiguou": true,
+   "ok": true
+  },
+  {
+   "turnos": [
+    "quantos alunos o professor [advisor-I] orienta?"
+   ],
+   "esperado": "program-4",
+   "programa": "program-7",
+   "desambiguou": false,
+   "ok": false
+  },
+  {
+   "turnos": [
+    "no program-2 a qualificação é com 75% dos créditos, e no program-1 como é?"
+   ],
+   "esperado": "program-1",
+   "programa": "program-2",
+   "desambiguou": true,
+   "ok": false
+  },
+  {
+   "turnos": [
+    "sou do mestrado em matemática, mas queria saber as obrigatórias da computação"
+   ],
+   "esperado": "program-2",
+   "programa": "program-2",
+   "desambiguou": false,
+   "ok": true
+  },
+  {
+   "turnos": [
+    "o professor [surname-M] orienta quantos alunos?"
+   ],
+   "esperado": "desambiguar_ou_especificar",
+   "programa": null,
+   "desambiguou": true,
+   "ok": true
+  },
+  {
+   "turnos": [
+    "quem ministra otimização?"
+   ],
+   "esperado": "desambiguar",
+   "programa": "program-1",
+   "desambiguou": false,
+   "ok": false
+  },
+  {
+   "turnos": [
+    "qual programa tem mais alunos ativos?"
+   ],
+   "esperado": "qualquer",
+   "programa": null,
+   "desambiguou": true,
+   "ok": true
+  },
+  {
+   "turnos": [
+    "a proficiência em inglês do [partner-institute] vale para a the-university?"
+   ],
+   "esperado": "program-1",
+   "programa": null,
+   "desambiguou": true,
+   "ok": false
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+Translation of the judge prompt (original in Portuguese, run at
+temperature 0 against gpt-oss-120B via a chat endpoint):
+
+You are a rigorous evaluator of academic assistants.
+
+STUDENT QUESTION: {question}
+
+GOLD FACTS (verified in official sources, the correct answer MUST
+contain them): {facts}
+
+ASSISTANT ANSWER: {answer}
+
+Rate the answer on 4 dimensions, each from 1 (very poor) to 5
+(excellent):
+- correctness: do the stated facts match the gold facts?
+- groundedness: does it cite an official source with a date? does it
+  avoid claims beyond the facts?
+- completeness: does it answer everything that was asked?
+- naturalness: clear, organized, proper service tone?
+
+Reply ONLY with valid JSON:
+{"correctness": n, "groundedness": n, "completeness": n,
+ "naturalness": n, "justification": "1 sentence"}

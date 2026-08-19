@@ -1,0 +1,444 @@
+{
+ "agregado": {
+  "correcao": 4.520833333333333,
+  "fundamentacao": 4.416666666666667,
+  "completude": 4.458333333333333,
+  "naturalidade": 4.791666666666667,
+  "n": 48,
+  "media_geral": 4.546875
+ },
+ "notas": [
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta apresenta todos os fatos‑ouro, cita fonte oficial com data e responde de forma clara e completa.",
+   "pergunta": "quantos créditos preciso no mestrado em [field-1]?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta apresenta todos os fatos corretos, cita fonte oficial, responde integralmente e está bem escrita.",
+   "pergunta": "quantos créditos tem o doutorado do program-1?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta apresenta corretamente [surname-A] e [surname-B], cita fonte oficial com data, responde integralmente e está bem escrita.",
+   "pergunta": "quem coord[national-entry-exam] o program-1?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 3,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Inclui os fatos‑ouro e fonte, mas adiciona detalhes não confirmados.",
+   "pergunta": "qual a ementa de análise de decisão no program-1?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta apresenta todos os fatos‑ouro corretos, cita fonte oficial com data, responde integralmente e está bem escrita.",
+   "pergunta": "o program-1 tem cotas no processo seletivo?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 3,
+   "fundamentacao": 4,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Os números principais estão corretos, mas a inclusão de 2 pós‑doutorandos não consta dos fatos‑ouro, embora a resposta seja clara e cite fonte.",
+   "pergunta": "quantos alunos o professor [advisor-C] orienta no program-1?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta apresenta todos os fatos‑ouro, cita fonte oficial e responde de forma clara e completa.",
+   "pergunta": "quantos créditos tem o mestrado em [field-2]?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta apresenta todos os fatos‑ouro corretos, cita fontes oficiais, cobre integralmente a pergunta e está bem escrita.",
+   "pergunta": "quais os prazos de qualificação no program-2?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Resposta correta, bem fundamen[surname-F] e apresen[surname-F] de forma clara e organizada.",
+   "pergunta": "quem ministra redes neurais no program-2?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta apresenta todos os fatos‑ouro, cita fonte com data, cobre as regras solici[surname-F]s e está bem escrita.",
+   "pergunta": "quais as regras da bolsa de mestrado no program-2?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Apresentou todas as disciplinas corretas, citou fonte oficial, respondeu integralmente e de forma clara.",
+   "pergunta": "quais disciplinas estão em oferta no program-2 neste semestre?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 4,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta cobre os fatos‑ouro, cita fonte oficial e responde de forma clara e completa.",
+   "pergunta": "preciso publicar para defender o doutorado no program-2?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta apresenta todos os fatos‑ouro corretos, cita fonte oficial com data, cobre totalmente a pergunta e está clara e bem estruturada.",
+   "pergunta": "quantos créditos no mestrado em [field-3]?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta apresenta o professor correto, cita fonte oficial com data e responde de forma clara e completa.",
+   "pergunta": "quem ministra introdução à proteômica na [field-3]?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Resposta cobre todos os fatos‑ouro, cita fonte oficial, responde integralmente e está bem escrita.",
+   "pergunta": "preciso publicar artigo para defender o mestrado em [field-3]?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Resposta correta, bem fundamen[surname-F] e completa.",
+   "pergunta": "quem coord[national-entry-exam] o programa de [field-3]?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 3,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Inclui todos os fatos‑ouro, mas a fonte ci[surname-F] não é claramente a oficial para a qualificação e adiciona detalhes extras.",
+   "pergunta": "quando faço a qualificação no mestrado em [field-3]?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 4,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta acerta os números, cita fonte com data, responde totalmente à pergunta e está bem escrita, embora adicione detalhes não exigidos.",
+   "pergunta": "quantos créditos preciso no mestrado em [field-7]?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Resposta cobre todos os fatos, cita fonte oficial e está clara e bem organizada.",
+   "pergunta": "o que compõe o trabalho de conclusão no program-7?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 3,
+   "fundamentacao": 2,
+   "completude": 3,
+   "naturalidade": 4,
+   "justificativa": "Inclui as duas disciplinas corretas, mas adiciona informações não verificadas e a fonte ci[surname-F] não é claramente oficial.",
+   "pergunta": "quais as obrigatórias do mestrado em [field-7]?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Resposta correta, bem fundamen[surname-F], completa e redigida de forma clara e adequada.",
+   "pergunta": "quem coord[national-entry-exam] o program-8?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 4,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Resposta correta e completa, cita fonte oficial porém sem data.",
+   "pergunta": "como é o ingresso no program-8?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Resposta correta, bem fundamen[surname-F], completa e clara.",
+   "pergunta": "qual o prazo de integralização do mestrado em [field-4]?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Resposta correta, bem fundamen[surname-F], completa e redigida de forma clara e adequada.",
+   "pergunta": "quantos créditos de atividades complementares no program-4?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Resposta correta, bem fundamen[surname-F], completa e clara.",
+   "pergunta": "quem coord[national-entry-exam] o program-4?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta está correta, bem fundamen[surname-F], completa e apresen[surname-F] de forma clara e amigável.",
+   "pergunta": "quantos alunos o programa de [field-4] já formou?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 4,
+   "justificativa": "Resposta correta e completa, com fonte ci[surname-F], porém inclui um comentário extra fora do escopo da pergunta.",
+   "pergunta": "quantos créditos no doutorado em [field-5]?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 4,
+   "justificativa": "Resposta correta e bem fundamen[surname-F], mas inclui pergunta extra desnecessária que reduz levemente a naturalidade.",
+   "pergunta": "quem ministra materiais cerâmicos no program-5?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 2,
+   "fundamentacao": 3,
+   "completude": 2,
+   "naturalidade": 4,
+   "justificativa": "A resposta inclui uma disciplina extra não lis[surname-F] nos fatos‑ouro, embora seja clara e bem estruturada.",
+   "pergunta": "quais as disciplinas obrigatórias do program-5?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta apresenta todos os fatos‑ouro, cita fonte oficial com data e responde de forma clara e completa.",
+   "pergunta": "posso substituir créditos por artigo no program-5?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Resposta correta, bem fundamen[surname-F] e completa.",
+   "pergunta": "quem coord[national-entry-exam] o program-5?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 3,
+   "fundamentacao": 3,
+   "completude": 2,
+   "naturalidade": 5,
+   "justificativa": "Inclui as duas disciplinas corretas, mas adiciona informações não confirmadas, embora seja bem escrita e cite uma fonte.",
+   "pergunta": "quais as disciplinas obrigatórias do program-6?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta apresenta todos os fatos‑ouro, cita fonte oficial e explica de forma clara e completa o processo de qualificação.",
+   "pergunta": "como funciona a qualificação no program-6?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta apresenta todos os fatos‑ouro, cita fonte oficial e responde de forma clara e completa.",
+   "pergunta": "quantos créditos preciso no mestrado em [field-6]?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Resposta inclui o fato ouro, cita fonte oficial com data, cobre a ementa completa e está bem escrita.",
+   "pergunta": "qual a ementa de álgebra linear no program-6?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 3,
+   "fundamentacao": 4,
+   "completude": 4,
+   "naturalidade": 5,
+   "justificativa": "Acertou os fatos‑ouro, mas inclui informações não confirmadas e falta data na citação.",
+   "pergunta": "como solicito o exame de qualificação no program-2?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 4,
+   "naturalidade": 5,
+   "justificativa": "A resposta cobre os fatos‑ouro e cita fonte, mas poderia incluir detalhes como prazos ou pagamento para ser totalmente completa.",
+   "pergunta": "como funciona a matrícula depois de aprovado no program-2?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta está correta, bem fundamen[surname-F], completa e redigida de forma clara e adequada.",
+   "pergunta": "quantas disciplinas posso cursar como aluno especial?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 1,
+   "fundamentacao": 1,
+   "completude": 2,
+   "naturalidade": 3,
+   "justificativa": "A resposta contém informações não verificadas e possivelmente falsas, citando fontes inexistentes, embora esteja bem escrita.",
+   "pergunta": "que teses já saíram sobre otimização no program-1?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta fornece o número correto, cita fonte oficial com data, responde integralmente e está redigida de forma clara e adequada.",
+   "pergunta": "quantos alunos o program-5 já titulou?",
+   "tipo": "single"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 3,
+   "naturalidade": 5,
+   "justificativa": "Os números estão corretos e a fonte é ci[surname-F], mas falta afirmar explicitamente que o professor mencionado é o coord[national-entry-exam]dor do program-4.",
+   "pergunta": "quem coord[national-entry-exam] o program-4? → e quantos alunos ele orienta?",
+   "tipo": "multi"
+  },
+  {
+   "correcao": 3,
+   "fundamentacao": 3,
+   "completude": 2,
+   "naturalidade": 4,
+   "justificativa": "Apresenta os números corretos mas só para o doutorado, omite o mestrado e adiciona detalhes não solicitados.",
+   "pergunta": "quantos créditos preciso no mestrado em [field-1]? → e no d",
+   "tipo": "multi"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 2,
+   "naturalidade": 4,
+   "justificativa": "A resposta traz o número 8 corretamente e cita fonte, mas não indica quem realmente trabalha com otimização no program-1.",
+   "pergunta": "quem manja de otimização no program-1? → esse [surname-C] ai orienta muita gent",
+   "tipo": "multi"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta inclui o fato‑ouro, cita fonte oficial e apresenta a lista completa de disciplinas de forma clara e bem estruturada.",
+   "pergunta": "quais disciplinas estão em oferta neste semestre? → program-2",
+   "tipo": "multi"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Forneceu links Lattes corretos, citou fonte oficial e respondeu de forma clara e completa.",
+   "pergunta": "quero um orientador de aprendizado de máquina no program-2 → manda o latte",
+   "tipo": "multi"
+  },
+  {
+   "correcao": 3,
+   "fundamentacao": 2,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Respondeu o número correto de créditos, mas adicionou detalhes não verificados e a fonte não está claramente confirmada.",
+   "pergunta": "sou do mestrado em [field-3] → quantos créditos eu preciso?",
+   "tipo": "multi"
+  },
+  {
+   "correcao": 3,
+   "fundamentacao": 5,
+   "completude": 3,
+   "naturalidade": 4,
+   "justificativa": "A resposta menciona pesquisas de 2025 e cita fonte, mas inclui detalhes possivelmente imprecisos e não cobre todas as pesquisas relevantes.",
+   "pergunta": "que pesquisas já rolaram sobre redes neurais na computação? → alguma d",
+   "tipo": "multi"
+  },
+  {
+   "correcao": 3,
+   "fundamentacao": 2,
+   "completude": 2,
+   "naturalidade": 4,
+   "justificativa": "Cita o formulário corretamente, mas falta detalhar a qualificação e a fonte não está completa nem totalmente pertinente.",
+   "pergunta": "como funciona a qualificação no program-6? → e as bolsas?",
+   "tipo": "multi"
+  }
+ ]
+}
