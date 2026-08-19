@@ -2,7 +2,7 @@
 
 Companion artifact for the UCC 2026 submission *SENSU: A Federated
 Multi-Agent Architecture with Per-Domain Knowledge Graphs for
-Trustworthy Institutional Assistants*.
+Auditable Institutional Assistants*.
 
 ## Contents
 
