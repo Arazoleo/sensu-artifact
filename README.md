@@ -51,3 +51,7 @@ output file and queries the judge model through a local chat endpoint
 - `results/baseline_llm.json`, `results/baseline_rag_mono.json`,
   `results/fallback_adversarial.json` - per-case metrics and aggregates
   (answer texts removed for anonymity).
+
+- `sim_distribuida.py` - emulated edge-cloud topology: cells as separate
+  processes each loading one KG, injected WAN round trips of 0-100 ms,
+  and a cell-failure isolation test.
