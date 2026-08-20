@@ -121,7 +121,7 @@ def main():
               f"| {statistics.median(rpc)*1000:7.1f} ms         "
               f"| {statistics.median(res)*1000:6.2f} ms")
 
-    # 3. falha de célula: derruba ppgcc, todas as consultas de novo
+    # 3. falha de célula: derruba program-2, todas as consultas de novo
     print("\nderrubando a célula program-2...")
     for prog, p in procs:
         if prog == "program-2":
