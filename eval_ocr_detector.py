@@ -20,7 +20,7 @@ import sys
 sys.path.insert(0, ".")
 from PIL import Image, ImageDraw, ImageFont  # noqa: E402
 
-import gerar_kg_ppgcc as g  # noqa: E402
+import gerar_kg_program2 as g  # extractor of program-2  # noqa: E402
 
 BASE_IMG = "/tmp/program-2/horarios.jpg"
 DIR_EXP = "/tmp/ocr_exp"
