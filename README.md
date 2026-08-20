@@ -55,3 +55,18 @@ output file and queries the judge model through a local chat endpoint
 - `sim_distribuida.py` - emulated edge-cloud topology: cells as separate
   processes each loading one KG, injected WAN round trips of 0-100 ms,
   and a cell-failure isolation test.
+
+## Ablation, self-maintenance, and distributed probes (added)
+
+- `eval_ablacao_roteamento.py` - routing ablation: deterministic layers
+  only, LLM router only, and the production hybrid.
+- `eval_ocr_detector.py` - controlled variants of the image-published
+  offering measuring the OCR drift detector (v1 name matching and v2
+  stored-line reconciliation).
+- `baseline_graphrag.py` + `results/baseline_graphrag.json` -
+  entity-graph baseline in the spirit of GraphRAG local search.
+- `celula_server.py`, `Dockerfile.celula`, `eval_multinode.py` - real
+  container rollout: one KG per container, genuine network delay via
+  tc netem, and a real cell-failure isolation test.
+- `eval_judge2.py` - second independent judge from a third model family
+  with inter-judge agreement.

@@ -1,0 +1,731 @@
+{
+ "agregado": {
+  "n": 48,
+  "exact_ok": 0.4791666666666667,
+  "fact_coverage": 0.5277777777777778,
+  "citation": 0.6875,
+  "dom_top1_ok": 0.6304347826086957,
+  "dom_precision": 0.5421583850931677,
+  "via_entidade": 0.3125
+ },
+ "casos": [
+  {
+   "tipo": "single",
+   "pergunta": "quantos créditos preciso no mestrado em [field-1]?",
+   "fatos": [
+    "36",
+    "26",
+    "10"
+   ],
+   "programa_esperado": "program-1",
+   "via_entidade": true,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.5714285714285714
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quantos créditos tem o doutorado do program-1?",
+   "fatos": [
+    "55",
+    "41",
+    "14"
+   ],
+   "programa_esperado": "program-1",
+   "via_entidade": false,
+   "fact_coverage": 0.3333333333333333,
+   "exact_ok": false,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.6
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quem coordena o program-1?",
+   "fatos": [
+    "Rosset",
+    "Bueno"
+   ],
+   "programa_esperado": "program-1",
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": true,
+   "dom_precision": 1.0
+  },
+  {
+   "tipo": "single",
+   "pergunta": "qual a ementa de análise de decisão no program-1?",
+   "fatos": [
+    "árvore de decisão",
+    "PO-212"
+   ],
+   "programa_esperado": "program-1",
+   "via_entidade": true,
+   "fact_coverage": 0.5,
+   "exact_ok": false,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.6
+  },
+  {
+   "tipo": "single",
+   "pergunta": "o program-1 tem cotas no processo seletivo?",
+   "fatos": [
+    "2",
+    "1",
+    "autodeclara"
+   ],
+   "programa_esperado": "program-1",
+   "via_entidade": false,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.4
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quantos alunos o professor [advisor-C] orienta no program-1?",
+   "fatos": [
+    "8",
+    "4",
+    "2"
+   ],
+   "programa_esperado": "program-1",
+   "via_entidade": true,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.625
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quantos créditos tem o mestrado em [field-2]?",
+   "fatos": [
+    "56",
+    "26",
+    "30"
+   ],
+   "programa_esperado": "program-2",
+   "via_entidade": false,
+   "fact_coverage": 0.3333333333333333,
+   "exact_ok": false,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.8
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quais os prazos de qualificação no program-2?",
+   "fatos": [
+    "75%",
+    "18",
+    "24"
+   ],
+   "programa_esperado": "program-2",
+   "via_entidade": false,
+   "fact_coverage": 0.3333333333333333,
+   "exact_ok": false,
+   "citation": true,
+   "dom_top1_ok": false,
+   "dom_precision": 0.2
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quem ministra redes neurais no program-2?",
+   "fatos": [
+    "[surname-D]"
+   ],
+   "programa_esperado": "program-2",
+   "via_entidade": true,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": false,
+   "dom_precision": 0.5
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quais as regras da bolsa de mestrado no program-2?",
+   "fatos": [
+    "CR",
+    "2",
+    "24 meses",
+    "FAPESP"
+   ],
+   "programa_esperado": "program-2",
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.2
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quais disciplinas estão em oferta no program-2 neste semestre?",
+   "fatos": [
+    "Redes Neurais",
+    "Engenharia De Software"
+   ],
+   "programa_esperado": "program-2",
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": false,
+   "dom_precision": 0.4
+  },
+  {
+   "tipo": "single",
+   "pergunta": "preciso publicar para defender o doutorado no program-2?",
+   "fatos": [
+    "aceite",
+    "Qualis A"
+   ],
+   "programa_esperado": "program-2",
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": true,
+   "dom_precision": 0.4
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quantos créditos no mestrado em [field-3]?",
+   "fatos": [
+    "25",
+    "10",
+    "15"
+   ],
+   "programa_esperado": "program-3",
+   "via_entidade": false,
+   "fact_coverage": 0.3333333333333333,
+   "exact_ok": false,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.8
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quem ministra introdução à proteômica na [field-3]?",
+   "fatos": [
+    "Zelanis"
+   ],
+   "programa_esperado": "program-3",
+   "via_entidade": true,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 1.0
+  },
+  {
+   "tipo": "single",
+   "pergunta": "preciso publicar artigo para defender o mestrado em [field-3]?",
+   "fatos": [
+    "submiss",
+    "inglês",
+    "Qualis"
+   ],
+   "programa_esperado": "program-3",
+   "via_entidade": false,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.8
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quem coordena o programa de [field-3]?",
+   "fatos": [
+    "Dayane",
+    "Tada"
+   ],
+   "programa_esperado": "program-3",
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": true,
+   "dom_precision": 0.8
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quando faço a qualificação no mestrado em [field-3]?",
+   "fatos": [
+    "9",
+    "18",
+    "orientador"
+   ],
+   "programa_esperado": "program-3",
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": true,
+   "dom_precision": 0.8
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quantos créditos preciso no mestrado em inovação tecnológica?",
+   "fatos": [
+    "56",
+    "24"
+   ],
+   "programa_esperado": "program-7",
+   "via_entidade": false,
+   "fact_coverage": 0.5,
+   "exact_ok": false,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.6
+  },
+  {
+   "tipo": "single",
+   "pergunta": "o que compõe o trabalho de conclusão no ppg-pit?",
+   "fatos": [
+    "dissertação",
+    "PTT",
+    "artigo"
+   ],
+   "programa_esperado": "program-7",
+   "via_entidade": true,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 1.0
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quais as obrigatórias do mestrado em inovação tecnológica?",
+   "fatos": [
+    "Metodologia Científica",
+    "Gestão Estratégica"
+   ],
+   "programa_esperado": "program-7",
+   "via_entidade": false,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.6
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quem coordena o program-8?",
+   "fatos": [
+    "Mesquita"
+   ],
+   "programa_esperado": "program-8",
+   "via_entidade": false,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 1.0
+  },
+  {
+   "tipo": "single",
+   "pergunta": "como é o ingresso no program-8?",
+   "fatos": [
+    "ENA"
+   ],
+   "programa_esperado": "program-8",
+   "via_entidade": false,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.2
+  },
+  {
+   "tipo": "single",
+   "pergunta": "qual o prazo de integralização do mestrado em [field-4]?",
+   "fatos": [
+    "12",
+    "36"
+   ],
+   "programa_esperado": "program-4",
+   "via_entidade": true,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 1.0
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quantos créditos de atividades complementares no program-4?",
+   "fatos": [
+    "8"
+   ],
+   "programa_esperado": "program-4",
+   "via_entidade": false,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.2
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quem coordena o program-4?",
+   "fatos": [
+    "Thiago Martini",
+    "Matheus"
+   ],
+   "programa_esperado": "program-4",
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": true,
+   "dom_precision": 1.0
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quantos alunos o programa de [field-4] já formou?",
+   "fatos": [
+    "47"
+   ],
+   "programa_esperado": "program-4",
+   "via_entidade": true,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": true,
+   "dom_precision": 1.0
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quantos créditos no doutorado em engenharia de materiais?",
+   "fatos": [
+    "20",
+    "12",
+    "8"
+   ],
+   "programa_esperado": "program-5",
+   "via_entidade": false,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.2
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quem ministra materiais cerâmicos no ppg-ecm?",
+   "fatos": [
+    "Ana Paula"
+   ],
+   "programa_esperado": "program-5",
+   "via_entidade": true,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 1.0
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quais as disciplinas obrigatórias do program-5?",
+   "fatos": [
+    "Ciência de Materiais",
+    "Termodinâmica"
+   ],
+   "programa_esperado": "program-5",
+   "via_entidade": false,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": false,
+   "dom_precision": 0.2
+  },
+  {
+   "tipo": "single",
+   "pergunta": "posso substituir créditos por artigo no program-5?",
+   "fatos": [
+    "4",
+    "Qualis",
+    "primeiro autor"
+   ],
+   "programa_esperado": "program-5",
+   "via_entidade": false,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": false,
+   "dom_precision": 0.4
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quem coordena o program-5?",
+   "fatos": [
+    "Christiane",
+    "Kátia"
+   ],
+   "programa_esperado": "program-5",
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": null,
+   "dom_precision": null
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quais as disciplinas obrigatórias do program-6?",
+   "fatos": [
+    "Análise",
+    "Álgebra Linear"
+   ],
+   "programa_esperado": "program-6",
+   "via_entidade": false,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": false,
+   "dom_precision": 0.2
+  },
+  {
+   "tipo": "single",
+   "pergunta": "como funciona a qualificação no program-6?",
+   "fatos": [
+    "duas fases",
+    "Opção I",
+    "Álgebra Linear Computacional"
+   ],
+   "programa_esperado": "program-6",
+   "via_entidade": false,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": false,
+   "dom_precision": 0.2
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quantos créditos preciso no mestrado em [field-6] pura e aplicada?",
+   "fatos": [
+    "56",
+    "24"
+   ],
+   "programa_esperado": "program-6",
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": true,
+   "dom_precision": 1.0
+  },
+  {
+   "tipo": "single",
+   "pergunta": "qual a ementa de álgebra linear no program-6?",
+   "fatos": [
+    "Cayley-Hamilton"
+   ],
+   "programa_esperado": "program-6",
+   "via_entidade": true,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": false,
+   "dom_precision": 0.5714285714285714
+  },
+  {
+   "tipo": "single",
+   "pergunta": "como solicito o exame de qualificação no program-2?",
+   "fatos": [
+    "Google Forms",
+    "30 dias"
+   ],
+   "programa_esperado": "program-2",
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": true,
+   "dom_top1_ok": false,
+   "dom_precision": 0.2
+  },
+  {
+   "tipo": "single",
+   "pergunta": "como funciona a matrícula depois de aprovado no program-2?",
+   "fatos": [
+    "[enrollment-system]",
+    "pré-matrícula"
+   ],
+   "programa_esperado": "program-2",
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": false,
+   "dom_precision": 0.0
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quantas disciplinas posso cursar como aluno especial?",
+   "fatos": [
+    "duas"
+   ],
+   "programa_esperado": null,
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": null,
+   "dom_precision": null
+  },
+  {
+   "tipo": "single",
+   "pergunta": "que teses já saíram sobre otimização no program-1?",
+   "fatos": [
+    "Mestrado"
+   ],
+   "programa_esperado": "program-1",
+   "via_entidade": true,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": false,
+   "dom_precision": 0.0
+  },
+  {
+   "tipo": "single",
+   "pergunta": "quantos alunos o program-5 já titulou?",
+   "fatos": [
+    "286"
+   ],
+   "programa_esperado": "program-5",
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": false,
+   "dom_precision": 0.2
+  },
+  {
+   "tipo": "multi",
+   "pergunta": "quem coordena o program-4? e quantos alunos ele orienta?",
+   "fatos": [
+    "9",
+    "8"
+   ],
+   "programa_esperado": "program-4",
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": true,
+   "dom_precision": 0.5
+  },
+  {
+   "tipo": "multi",
+   "pergunta": "quantos créditos preciso no mestrado em [field-1]? e no doutorado?",
+   "fatos": [
+    "55",
+    "41"
+   ],
+   "programa_esperado": "program-1",
+   "via_entidade": true,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.5714285714285714
+  },
+  {
+   "tipo": "multi",
+   "pergunta": "quem manja de otimização no program-1? esse chaves ai orienta muita gente?",
+   "fatos": [
+    "8"
+   ],
+   "programa_esperado": "program-1",
+   "via_entidade": true,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": true,
+   "dom_top1_ok": false,
+   "dom_precision": 0.0
+  },
+  {
+   "tipo": "multi",
+   "pergunta": "quais disciplinas estão em oferta neste semestre? program-2",
+   "fatos": [
+    "Redes Neurais"
+   ],
+   "programa_esperado": "program-2",
+   "via_entidade": false,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": true,
+   "dom_top1_ok": false,
+   "dom_precision": 0.6
+  },
+  {
+   "tipo": "multi",
+   "pergunta": "quero um orientador de aprendizado de máquina no program-2 manda o lattes deles",
+   "fatos": [
+    "lattes.cnpq.br"
+   ],
+   "programa_esperado": "program-2",
+   "via_entidade": true,
+   "fact_coverage": 0.0,
+   "exact_ok": false,
+   "citation": false,
+   "dom_top1_ok": false,
+   "dom_precision": 0.5
+  },
+  {
+   "tipo": "multi",
+   "pergunta": "sou do mestrado em [field-3] quantos créditos eu preciso?",
+   "fatos": [
+    "25"
+   ],
+   "programa_esperado": "program-3",
+   "via_entidade": false,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": true,
+   "dom_precision": 0.8
+  },
+  {
+   "tipo": "multi",
+   "pergunta": "que pesquisas já rolaram sobre redes neurais na computação? alguma delas é de 2025?",
+   "fatos": [
+    "2025"
+   ],
+   "programa_esperado": "program-2",
+   "via_entidade": true,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": false,
+   "dom_precision": 0.5
+  },
+  {
+   "tipo": "multi",
+   "pergunta": "como funciona a qualificação no program-6? e as bolsas?",
+   "fatos": [
+    "formulário"
+   ],
+   "programa_esperado": "program-6",
+   "via_entidade": false,
+   "fact_coverage": 1.0,
+   "exact_ok": true,
+   "citation": true,
+   "dom_top1_ok": false,
+   "dom_precision": 0.2
+  }
+ ]
+}

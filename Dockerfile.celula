@@ -1,0 +1,8 @@
+FROM python:3.12-slim
+RUN apt-get update && apt-get install -y --no-install-recommends iproute2 \
+    && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+COPY src/programs ./src/programs
+COPY eval/celula_server.py .
+ENV PROGRAMA=program-1 PORTA=8100
+CMD ["python", "celula_server.py"]
