@@ -1,0 +1,316 @@
+{
+ "agregado": {
+  "correcao": 4.894736842105263,
+  "fundamentacao": 4.7368421052631575,
+  "completude": 4.657894736842105,
+  "naturalidade": 4.842105263157895,
+  "n": 38,
+  "media_geral": 4.782894736842105
+ },
+ "notas": [
+  {
+   "correcao": 5,
+   "fundamentacao": 4,
+   "completude": 5,
+   "naturalidade": 4,
+   "justificativa": "A resposta é correta e inclui todas as informações necessárias, mas a fonte não é especificada e faltaria mais detalhes sobre os créditos específicos.",
+   "pergunta": "quantos créditos preciso no mestrado em [field-1]?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta do assistente é exata e inclui todos os fatos-ouro mencionados, com uma fonte oficial e apresentação clara.",
+   "pergunta": "qual a ementa de análise de decisão no program-1?"
+  },
+  {
+   "correcao": 4,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta incluiu informações relevantes e fontes, mas faltou mencionar 'autodeclaração' explicitamente.",
+   "pergunta": "o program-1 tem cotas no processo seletivo?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta do assistente é exata e apresenta todos os fatos-ouro corretamente. Ele menciona a fonte oficial e divide os alunos por graus de pós-graduação, o que é coerente com as informações fornecidas.",
+   "pergunta": "quantos alunos o professor [advisor-C] orienta no program-1?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é excelente, como todos os fatos apresentados batem perfeitamente com os fatos-ouro e a fonte mencionada é oficial e recente.",
+   "pergunta": "quantos créditos tem o mestrado em [field-2]?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta do assistente é excelente, apresentando todos os fatos corretamente e de forma bem fundamentada, completa e clara.",
+   "pergunta": "quais os prazos de qualificação no program-2?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 3,
+   "naturalidade": 4,
+   "justificativa": "A resposta é correta e baseada em fontes oficialas. No entanto, ela só responde parcialmente à pergunta, abordando apenas quem ministra a disciplina e não fornecendo mais detalhes sobre a disciplina.",
+   "pergunta": "quem ministra redes neurais no program-2?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta do assistente incluiu todos os fatos-ouro, mencionou a fonte oficial e evitou mencionar coisas adicionais. Fora isso, a structura e o conteúdo foram claros e organizados.",
+   "pergunta": "quais as regras da bolsa de mestrado no program-2?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é exata e inclui todas as disciplinas mencionadas, com fonte oficial e apresentação clara.",
+   "pergunta": "quais disciplinas estão em oferta no program-2 neste semestre?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta do assistente é clara, bem fundamentada e integralmente responde à pergunta. Ele menciona a norma exige um artigo Qualis A, inclui uma fonte oficial e menciona possíveis exceções.",
+   "pergunta": "preciso publicar para defender o doutorado no program-2?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 4,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é correta e inclui todas as informações necessárias, exceto a fonte explicitly mencionada.",
+   "pergunta": "quantos créditos no mestrado em [field-3]?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 4,
+   "completude": 4,
+   "naturalidade": 4,
+   "justificativa": "A resposta é correta em relação aos fatos-ouro, mas falta mencionar a fonte oficial e o horário da Disciplina.",
+   "pergunta": "quem ministra introdução à proteômica na [field-3]?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "As respostas do avaliador são completas, claras e bem fundamentadas. Ele usou fontes oficiais e relevantes para confirmar as informações.",
+   "pergunta": "preciso publicar artigo para defender o mestrado em [field-3]?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é clara, bem fundamentada e completa, com todas as informações necessárias de forma organizada.",
+   "pergunta": "quando faço a qualificação no mestrado em [field-3]?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta do assistente é exata e inclui os créditos necessários (56) e a distribuição detalhada (24 para cursos, 24 para homologação da defesa e outros créditos complementares). Além disso, menciona fontes officiais e explica claramente o que foi perguntado.",
+   "pergunta": "quantos créditos preciso no mestrado em inovação tecnológica?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta do assistente é exata e consistente com os fatos-ouro, incluindo a dissertação, PTT e o artigo. Ela fornece uma fundamentação sólida com fontes official e apresenta um roteiro integral e bem organizado.",
+   "pergunta": "o que compõe o trabalho de conclusão no ppg-pit?"
+  },
+  {
+   "correcao": 4,
+   "fundamentacao": 4,
+   "completude": 3,
+   "naturalidade": 5,
+   "justificativa": "A resposta incluiu todas as disciplinas obrigatórias mencionadas, exceto duas adicionais que não são obrigatórias.",
+   "pergunta": "quais as obrigatórias do mestrado em inovação tecnológica?"
+  },
+  {
+   "correcao": 3,
+   "fundamentacao": 4,
+   "completude": 2,
+   "naturalidade": 5,
+   "justificativa": "A resposta incluiu uma parte correta (o ENA) mas falta mencionar outros passos como a verificação do edital e os requisitos específicos de cada ano.",
+   "pergunta": "como é o ingresso no program-8?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é correta, fundamentada na fonte oficial e apresenta todas as informações necessárias de forma clara e organizada.",
+   "pergunta": "qual o prazo de integralização do mestrado em [field-4]?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 4,
+   "completude": 1,
+   "naturalidade": 5,
+   "justificativa": "A resposta incluiu os nomes corretos dos coordenadores do PPG-EB e mencionou a fonte oficial, mas não respondeu à pergunta sobre osembros da CEPG.",
+   "pergunta": "quem coordena o program-4?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é correta e inclui fontes e detalhes relevantes. O conteúdo é completo e apresentado de forma clara.",
+   "pergunta": "quantos alunos o programa de [field-4] já formou?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é correta, fundamentada nas fontes oficiais e apresenta todas as informações necessárias de forma clara e organizada.",
+   "pergunta": "quantos créditos no doutorado em engenharia de materiais?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é exata e inclui a fonte oficial, sem mencionar coisas adicionais.",
+   "pergunta": "quem ministra materiais cerâmicos no ppg-ecm?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 4,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta incluiu as disciplinas obrigatórias corretas e mencionou a opção de eletivas, mas não explicitamente citou a fonte oficial.",
+   "pergunta": "quais as disciplinas obrigatórias do program-5?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 4,
+   "naturalidade": 5,
+   "justificativa": "A resposta do assistente incluiu todas as disciplinas obrigatórias do PPG-Mat, com as respectivas créditos e horas de estudo, e mencionou as opções de eletivas para complementar a formação. A fonte usada foi oficial e a data fornecida é recente.",
+   "pergunta": "quais as disciplinas obrigatórias do program-6?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é clara, bem fundamentada e completa, apresentando todos os fatos necessários de forma organizada.",
+   "pergunta": "como funciona a qualificação no program-6?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é correta e inclui todas as informações necessárias, com fonte oficial e apresentação clara.",
+   "pergunta": "quantos créditos preciso no mestrado em matemática pura e aplicada?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta do assistente é exenta de erros e bem organizada, incluindo todos os fatos-ouro e uma fonte oficial.",
+   "pergunta": "como solicito o exame de qualificação no program-2?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 4,
+   "completude": 5,
+   "naturalidade": 4,
+   "justificativa": "A resposta incluiu todos os fatos-ouro, mas a fonte da linkagem pode estar desatualizada e não está totalmente confiante.",
+   "pergunta": "como funciona a matrícula depois de aprovado no program-2?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é clara, bem fundamentada e completa. Ele menciona a fonte oficial e a data coletada, o que confere confiança.",
+   "pergunta": "quantas disciplinas posso cursar como aluno especial?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é exata e inclui todas as teses mencionadas, com fontes e datas corretas.",
+   "pergunta": "que teses já saíram sobre otimização no program-1?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é clara, direta e inclui a fonte oficial, mostrando uma boa compreensão dos fatos.",
+   "pergunta": "quantos alunos o program-5 já titulou?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 4,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "Resposta correta e detalhada, incluindo fonte oficial.",
+   "pergunta": "quem coordena o program-4? → e quantos alunos ele orienta?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 4,
+   "completude": 5,
+   "naturalidade": 4,
+   "justificativa": "A resposta é correta e inclui os fatos-ouro, mas a fundamentação menciona a fonte de forma implícita.",
+   "pergunta": "quantos créditos preciso no mestrado em [field-1]? → e no d"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é correta e apresenta todos os fatos-ouro, com fonte oficial e data precisa. Ela também é clara, bem organizada e natural.",
+   "pergunta": "quem manja de otimização no program-1? → esse chaves ai orienta muita gent"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta do assistente é exata e aligna-se perfeitamente com os fatos-ouro fornecidos. Ele listou todas as disciplinas disponíveis no semestre, incluindo as opções presenciais, híbridas e remota, Alonge, a fonte oficial foi mencionada e não há excessos de informações.",
+   "pergunta": "quais disciplinas estão em oferta neste semestre? → program-2"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 5,
+   "justificativa": "A resposta é correta, baseada nas fontes oficiais e aborda todos os pontos do questionário de forma clara e organizada.",
+   "pergunta": "sou do mestrado em [field-3] → quantos créditos eu preciso?"
+  },
+  {
+   "correcao": 5,
+   "fundamentacao": 5,
+   "completude": 5,
+   "naturalidade": 4,
+   "justificativa": "A resposta é clara e bem organizada, com todos os fatos-ouro presentes e explicados de forma integral.",
+   "pergunta": "que pesquisas já rolaram sobre redes neurais na computação? → alguma d"
+  }
+ ]
+}
